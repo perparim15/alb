@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Big Brother Vip 1" group-title="Dukagjini",dukagjini
-https://vala-edge4.kosovotelecom.com:11610/auth-streaming/4,59f27259acb94e386d689f8ed9e26af6ebef09e1,1796996635,pasllaniPRZ,0-tvdukagjini,2,2,2,2,2,2,2,2,SMART_TV,61918,all,none,default,213.163.125.218,MPEG-CENC,false,1/hls/stream/live/0-tvdukagjini/21/index.m3u8
 #EXTINF:-1 tvg-name="Big Brother Vip 2" group-title="Big Brother",Big Brother Vip 2
 http://138.226.249.38:8008/sunshine/xi8cjbuOiVRWhDbT7q2P5fZQpF_1dIabyStzEd7SEbY_IaGYpd8GwQdDO0Cngw25mNwzFMOZyR8NPB9YQYXUxuqZjhSjKAkjyci2fFfEt9qyBIQ3EGNW58yI-N7PII43htzwJ_jK1UQrBBx4R-NKGMyPgi6V7HkpCplxMKuLU3H0BsVEvchXdbrKJEBGqJfrmv4f-fNmOJw0vSiiZWeuski0h4mS5StsjPE-mo_iutA-5SFlheC03YYZ1bIYE5PV/hls/index.m3u8
 #EXTINF:-1 tvg-name="Art Doku 1" group-title="Dokumentar",Art Doku 1
